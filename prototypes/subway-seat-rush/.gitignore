@@ -3,3 +3,18 @@
 
 # Original, unoptimized source model (the optimized runtime asset is tracked under assets/models/)
 subway.glb
+
+# Unity-generated caches and local editor state
+/Unity/[Ll]ibrary/
+/Unity/[Tt]emp/
+/Unity/[Oo]bj/
+/Unity/[Bb]uild/
+/Unity/[Bb]uilds/
+/Unity/[Ll]ogs/
+/Unity/[Uu]ser[Ss]ettings/
+/Unity/[Mm]emoryCaptures/
+/Unity/[Rr]ecordings/
+/Unity/.vs/
+/Unity/*.csproj
+/Unity/*.sln
+/Unity/*.slnx
